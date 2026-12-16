@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-16T07:29:44.725Z",
+  "generatedAt": "2026-12-16T18:16:31.432Z",
   "source": {
     "name": "xStocks / Backed official deployment catalog",
     "url": "https://api.backed.fi/rest/tokens/wrappers?businessLine=xStocks",
@@ -3304,6 +3304,19 @@
       "wrappers": [
         {
           "address": "0x9b992d3ea7cbf45c0a2bb38dbdfb75e6822094bb",
+          "type": "ERC4626V2"
+        }
+      ]
+    },
+    {
+      "id": "cboex-mantle",
+      "name": "Cboe Global Markets xStock",
+      "symbol": "CBOEx",
+      "address": "0x7c6d7eb45ac0b82f8d3b258be8eafa1e1eb11dff",
+      "decimals": 18,
+      "wrappers": [
+        {
+          "address": "0xd3df6a27492e7b0eed62f5192aef8282915ccef5",
           "type": "ERC4626V2"
         }
       ]
@@ -13246,19 +13259,6 @@
         {
           "address": "0x9608a6eb064dd1c35ec9a4332bd9f8b05d1de66c",
           "type": "ERC4626"
-        }
-      ]
-    },
-    {
-      "id": "oktax-mantle",
-      "name": "Okta xStock",
-      "symbol": "OKTAx",
-      "address": "0x46e75757bdd40f3be9f6be392cb233e8772d946d",
-      "decimals": 18,
-      "wrappers": [
-        {
-          "address": "0x1976f7e48082a1b9af64a4b261334ea8e9b2fe61",
-          "type": "ERC4626V2"
         }
       ]
     }
