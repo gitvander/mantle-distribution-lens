@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-15T15:46:13.312Z",
+  "generatedAt": "2026-12-16T07:29:44.725Z",
   "source": {
     "name": "xStocks / Backed official deployment catalog",
     "url": "https://api.backed.fi/rest/tokens/wrappers?businessLine=xStocks",
@@ -10526,6 +10526,19 @@
       ]
     },
     {
+      "id": "kyivx-mantle",
+      "name": "Kyivstar xStock",
+      "symbol": "KYIVx",
+      "address": "0xd26d8f262131a28f12ba49d54eefa2bdc28658f5",
+      "decimals": 18,
+      "wrappers": [
+        {
+          "address": "0x5ee51cc57d7f3677a01e8aef2085d5d1891f92f9",
+          "type": "ERC4626V2"
+        }
+      ]
+    },
+    {
       "id": "ladx-mantle",
       "name": "Lithia Motors xStock",
       "symbol": "LADx",
@@ -13245,19 +13258,6 @@
       "wrappers": [
         {
           "address": "0x1976f7e48082a1b9af64a4b261334ea8e9b2fe61",
-          "type": "ERC4626V2"
-        }
-      ]
-    },
-    {
-      "id": "oledx-mantle",
-      "name": "Universal Display xStock",
-      "symbol": "OLEDx",
-      "address": "0x953e8aaae55263ebaf9b9e85a2a0e6edac5d678f",
-      "decimals": 18,
-      "wrappers": [
-        {
-          "address": "0x38399672a2cf2db2a38c66f334bb6b7fc651a322",
           "type": "ERC4626V2"
         }
       ]
