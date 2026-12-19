@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-19T06:53:07.746Z",
+  "generatedAt": "2026-12-19T13:05:06.442Z",
   "asset": {
     "id": "antx-mantle",
     "name": "Anthropic xStock",
@@ -13,12 +13,12 @@
     "contractCreatedBlock": 102759141,
     "contractCreatedAt": "2026-11-02T19:43:14.000Z",
     "firstTransferBlock": 103449500,
-    "lastTransferBlock": 104766280,
-    "lastIndexedBlock": 104766436,
-    "lastIndexedAt": "2026-12-19T06:53:04.000Z"
+    "lastTransferBlock": 104768204,
+    "lastIndexedBlock": 104777593,
+    "lastIndexedAt": "2026-12-19T13:04:58.000Z"
   },
   "stats": {
-    "transferCount": 4411,
+    "transferCount": 4423,
     "walletAddresses": [
       "0x5f7a4c11bde4f218f0025ef444c369d838ffa2ad",
       "0x41dee1855293e4450cd67459047f372d4d818143",
@@ -55,17 +55,17 @@
     "mints": 1,
     "burns": 0,
     "firstTransferBlock": 103449500,
-    "lastTransferBlock": 104766280
+    "lastTransferBlock": 104768204
   },
   "market": {
-    "capturedAt": "2026-12-19T06:53:07.813Z",
+    "capturedAt": "2026-12-19T13:05:06.489Z",
     "pairs": [
       {
         "dexId": "merchantmoe",
         "pairAddress": "0xf248f6f202A68E4fdfE103a0A06bA0cf89c07751",
         "priceUsd": "153.54",
         "liquidityUsd": 0,
-        "volumeH24": 864.91,
+        "volumeH24": 782.43,
         "url": "https://dexscreener.com/mantle/0xf248f6f202a68e4fdfe103a0a06ba0cf89c07751"
       }
     ]
@@ -77,6 +77,11 @@
         "id": "mantle-public",
         "label": "Mantle Public RPC",
         "url": "https://rpc.mantle.xyz"
+      },
+      {
+        "id": "publicnode-mantle",
+        "label": "PublicNode Mantle RPC",
+        "url": "https://mantle-rpc.publicnode.com"
       }
     ],
     "explorer": "https://mantlescan.xyz/token/0x909369940f22dc1c143ac78753a33f41597138b1",
